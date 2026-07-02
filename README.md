@@ -39,3 +39,7 @@ Please see the [releases page](https://github.com/BitGo/wallet-recovery-wizard/r
 ## Important Documentation
 
 Instructions to broadcast EOS transactions: [EOS.md](EOS.md)
+
+## Cloud Agent Demo
+
+This edit was made by a Cursor cloud agent.
